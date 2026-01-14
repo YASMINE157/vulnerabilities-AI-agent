@@ -24,5 +24,6 @@ def analyze_ot_risk(cve_id, description):
 
 if __name__ == "__main__":
     test_desc = "This vulnerability affects Siemens PLCs used in industrial control systems."
-    print("===== OT Risk Analysis =====")
+    print(" OT Risk Analysis ")
     print(analyze_ot_risk("CVE-TEST-1234", test_desc))
+
