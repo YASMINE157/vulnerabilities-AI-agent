@@ -1,0 +1,5 @@
+requests
+streamlit
+streamlit-autorefresh
+transformers
+torch
