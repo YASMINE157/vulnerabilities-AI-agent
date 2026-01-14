@@ -1,0 +1,16 @@
+[
+  {
+    "cve_id": "CVE-2024-1234",
+    "cvss": 9.8,
+    "published_date": "2026-01-14T10:00:00.000",
+    "description": "A buffer overflow vulnerability in Schneider Electric Modicon M580 CPUs could allow an attacker to execute arbitrary code via a specially crafted Modbus request.",
+    "OT_Risk_Analysis": "Critical Risk: An attacker can remotely stop the PLC logic, leading to an immediate shutdown of the factory assembly line. This could cause physical damage to sensitive machinery due to an uncontrolled stop sequence."
+  },
+  {
+    "cve_id": "CVE-2025-5678",
+    "cvss": 7.5,
+    "published_date": "2026-01-15T08:30:00.000",
+    "description": "Siemens SIMATIC S7-1500 CPUs are affected by a denial of service vulnerability in the PROFINET interface.",
+    "OT_Risk_Analysis": "High Risk: This vulnerability targets the communication layer. If exploited, the HMI will lose visibility of the process, making it impossible for operators to monitor tank levels or pressure, potentially leading to environmental hazards."
+  }
+]
